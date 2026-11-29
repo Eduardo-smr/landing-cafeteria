@@ -1,0 +1,201 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #3b2a20;
+  line-height: 1.6;
+}
+
+.nav {
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #3b2a20;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  color: white;
+}
+
+.nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav a {
+  color: #f5e6d3;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: #d4a373;
+}
+
+:root {
+  --color-abajo: #f5e6d3;
+}
+
+.hero {
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(245, 230, 211, 0) 45%,
+      rgba(245, 230, 211, 0.03) 50%,
+      rgba(245, 230, 211, 0.1) 56%,
+      rgba(245, 230, 211, 0.35) 67%,
+      rgba(245, 230, 211, 0.65) 78%,
+      rgba(245, 230, 211, 0.9) 89%,
+      rgba(245, 230, 211, 0.97) 95%,
+      #f5e6d3 100%
+    ),
+    url("imagenes/3.png");
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  color: white;
+  text-align: center;
+  padding: 8rem 1rem;
+  margin-bottom: -1px;
+}
+
+.hero a{
+      color: #f5e6d3;
+  text-decoration: none;
+}
+
+#menu {
+  background: var(--color-abajo);
+}
+
+#texto-menu{
+    text-align: center;
+}
+
+.cards{
+    border-radius: 10px;
+    height: 200px;
+}
+
+
+#card1 {
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(59, 42, 32, 1) 0%,
+      rgba(59, 42, 32, 1) 20%,
+      rgba(59, 42, 32, 0.87) 33%,
+      rgba(59, 42, 32, 0.53) 52%,
+      rgba(59, 42, 32, 0.19) 74%,
+      rgba(59, 42, 32, 0) 100%
+    ),
+    url("imagenes/esspreso.webp");
+  background-size: 100% 100%, 120% auto;
+  background-position: 0 0, 100% 85%;
+  background-repeat: no-repeat, no-repeat;
+  color: white;
+}
+
+#card2 {
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(59, 42, 32, 1) 0%,
+      rgba(59, 42, 32, 1) 20%,
+      rgba(59, 42, 32, 0.87) 33%,
+      rgba(59, 42, 32, 0.53) 52%,
+      rgba(59, 42, 32, 0.19) 74%,
+      rgba(59, 42, 32, 0) 100%
+    ),
+    url("imagenes/latte2.jpg");
+  background-size: 100% 100%, cover;
+  background-position: 0 0, 100% 50%;
+  background-repeat: no-repeat, no-repeat;
+  color: white;
+}
+
+
+
+#card3 {
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(59, 42, 32, 1) 0%,
+      rgba(59, 42, 32, 1) 20%,
+      rgba(59, 42, 32, 0.87) 33%,
+      rgba(59, 42, 32, 0.53) 52%,
+      rgba(59, 42, 32, 0.19) 74%,
+      rgba(59, 42, 32, 0) 100%
+    ),
+    url("imagenes/frappe.webp");
+  background-size: 100% 100%, cover;
+  background-position: 0 0, 50% 30%;
+  background-repeat: no-repeat, no-repeat;
+  color: white;
+}
+
+#card4 {
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(59, 42, 32, 1) 0%,
+      rgba(59, 42, 32, 1) 20%,
+      rgba(59, 42, 32, 0.87) 33%,
+      rgba(59, 42, 32, 0.53) 52%,
+      rgba(59, 42, 32, 0.19) 74%,
+      rgba(59, 42, 32, 0) 100%
+    ),
+    url("imagenes/cros.jpg");
+  background-size: 100% 100%, cover;
+  background-position: 0 0, 50% 45%;
+  background-repeat: no-repeat, no-repeat;
+  color: white;
+}
+
+
+#contenido {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  padding: 10px;
+}
+
+h3 {
+  font-family: "Roboto Slab", serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  padding: 10px;
+}
+
+p{
+    padding: 10px;
+     font-family: "Manrope", sans-serif;
+  font-weight: 400;
+}
+
+.precio{
+  padding-left: 10px;
+}
+
+
+.emoji{
+    padding-left: 10px;
+}
+
+
+#Nosotros{
+  padding-top: 50px;
+  background-color: #f5e6d3;
+}
+
+#sobre-nosotros{
+  background-color: #8a6a50;
+}
